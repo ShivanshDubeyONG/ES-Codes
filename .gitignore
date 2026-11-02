@@ -1,0 +1,21 @@
+# Keil uVision build artifacts
+*.o
+*.d
+*.crf
+*.lnp
+*.axf
+*.tra
+*.htm
+*.map
+*.dep
+*.uvopt
+*.uvgui*
+*.bak
+*.build_log.htm
+*.saved_uv4
+JLinkLog.txt
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
