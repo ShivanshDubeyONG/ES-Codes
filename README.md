@@ -11,18 +11,7 @@
 
 ---
 
-## 📑 Quick Navigation & Documentation Index
 
-| Module / Lab | Original PDF | Online Markdown Guide | Source Files Directory | Key Exercises / Highlights |
-|:---|:---:|:---:|:---:|:---|
-| **Hardware Interfacing** | [📄 Hardware Codes.pdf](Hardware%20Codes.pdf) | [📖 Hardware_Codes.md](Hardware_Codes.md) | [`hardware/`](hardware/) | LED Blink, 7-Segment (0–F), Stepper Motor, Buzzer, 4×4 Keypad + LCD |
-| **Lab 1: Data Transfer** | [📄 Lab 1 PDF](Lab_1_Data_Transfer_Instructions.pdf) | [📖 Lab 1 Guide](Lab_1_Data_Transfer_Instructions.md) | [`assembly/lab1/`](assembly/lab1/) | ROM to RAM Copy, Memory-to-Memory, Overlapping & Non-Overlapping Block Transfer, Array Reversal, Memory Alignment |
-| **Lab 2: Arithmetic (Add & Sub)** | [📄 Lab 2 PDF](Lab_2_Arithmetic_Addition_Subtraction.pdf) | [📖 Lab 2 Guide](Lab_2_Arithmetic_Addition_Subtraction.md) | [`assembly/lab2/`](assembly/lab2/) | 32-bit Add/Sub, 64-bit Sum Accumulator, 128-bit Addition & Subtraction (Multi-word), 2's Complement, xPSR (N, Z, C, V) Flags |
-| **Lab 3: Mult, Div, GCD & LCM** | [📄 Lab 3 PDF](Lab_3_Multiplication_Division_GCD_LCM.pdf) | [📖 Lab 3 Guide](Lab_3_Multiplication_Division_GCD_LCM.md) | [`assembly/lab3/`](assembly/lab3/) | 32-bit UMULL, Repetitive Addition Mult, BCD Multiplication, Sum of N Numbers (MLA), Euclidean GCD, LCM, Fibonacci, Division, Parity |
-| **Lab 4: Branching & Conversions** | [📄 Lab 4 PDF](Lab_4_Branching_Looping_Code_Conversion.pdf) | [📖 Lab 4 Guide](Lab_4_Branching_Looping_Code_Conversion.md) | [`assembly/lab4/`](assembly/lab4/) | Hex to Unpacked ASCII, ASCII to Packed Hex, Unpacked to Packed 32-bit, BCD to Hex, Hex to BCD, 32-bit BCD Unpack, Count 1's (PopCount) |
-| **Lab 5: Sorting & Searching** | [📄 Lab 5 PDF](Lab_5_Sorting_and_Searching.pdf) | [📖 Lab 5 Guide](Lab_5_Sorting_and_Searching.md) | [`assembly/lab5/`](assembly/lab5/) | Bubble Sort, Selection Sort, Recursive Factorial (Stack Frame), Linear Search, Stack Sorting (FA & FD with STMDB/LDM), Count Even/Odd |
-
----
 
 ## 🛠️ LPC1768 Hardware Programs Summary
 
