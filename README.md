@@ -5,9 +5,6 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Visibility: Public](https://img.shields.io/badge/Repo-Public-brightgreen.svg)]()
 
-> Complete repository containing all **ARM Cortex-M3 Assembly** and **Embedded C Hardware Interface** programs for the **Embedded Systems (IT 3144)** laboratory course at **MIT Manipal (Department of Information Technology)**.
->
-> 🚀 **Quick Copy-Paste Ready:** Every program is available both in the original PDF format and as cleanly formatted, syntax-highlighted Markdown and standalone `.s` / `.c` source files with 1-click copy support on GitHub.
 
 ---
 
